@@ -6,5 +6,8 @@
     "source.fixAll": "explicit"
   },
   "eslint.validate": ["javascript"],
-  "editor.defaultFormatter": "esbenp.prettier-vscode"
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  }
 }
