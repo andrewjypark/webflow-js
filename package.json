@@ -16,7 +16,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "concurrently \"npm run build-script-1\" \"npm run build-script-2\" \"npm run build-script-3\" \"npm run build-script-4\" \"npm run build-script-5\" \"npm run build-script-7\" \"npm run build-script-8\" \"npm run build-script-9\" \"npm run build-script-10\" \"npm run build-script-11\" \"npm run build-script-12\" \"npm run build-script-13\" \"npm run build-script-14\"",
+    "build": "concurrently \"npm run build-script-1\" \"npm run build-script-2\" \"npm run build-script-3\" \"npm run build-script-4\" \"npm run build-script-5\" \"npm run build-script-7\" \"npm run build-script-8\" \"npm run build-script-9\" \"npm run build-script-10\" \"npm run build-script-11\" \"npm run build-script-12\" \"npm run build-script-13\" \"npm run build-script-14\" \"npm run build-script-15\"",
     "build-script-1": "vite build --config 2.vite.config.js",
     "build-script-2": "vite build --config 1.vite.config.js",
     "build-script-3": "vite build --config 3.vite.config.js",
@@ -31,6 +31,7 @@
     "build-script-12": "vite build --config 12.vite.config.js",
     "build-script-13": "vite build --config 13.vite.config.js",
     "build-script-14": "vite build --config 14.vite.config.js",
+    "build-script-15": "vite build --config 15.vite.config.js",
     "clean": "rimraf -rf dist",
     "lint:fix": "eslint ./src --ext .js,.jsx --fix"
   },
@@ -48,9 +49,10 @@
     "vite-plugin-eslint": "^1.8.1"
   },
   "dependencies": {
+    "@barba/core": "^2.10.3",
     "concurrently": "^7.0.0",
     "esbuild": "^0.24.2",
-    "gsap": "^3.12.5",
+    "gsap": "^3.15.1",
     "imagesloaded": "^5.0.0",
     "js-cookie": "^3.0.5",
     "roughjs": "^4.6.6",
